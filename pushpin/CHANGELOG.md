@@ -17,6 +17,18 @@ Changes are grouped the way `diff.mjs` classifies them:
 An entry about the plugin rather than the capture adds **Fixed** for a bug in
 the toolchain, which `diff.mjs` has no category for.
 
+## 0.23.12 — 2026-11-30
+
+Weekly token capture found no token changes: all 300 Tokens variables, 131
+bindable keys and 169 hidden names match the kit, and all 131 published keys
+imported into the consuming file. Only the capture and verification dates moved.
+
+Re-captured: `tokens.figma.json` (captured 2026-11-23 → 2026-11-30),
+`variable-keys.figma.json` (captured 2026-11-23 → 2026-11-30; verified
+2026-11-23 → 2026-11-30).
+
+Every entry is unchanged; only the capture dates moved.
+
 ## 0.23.11 — 2026-11-23
 
 Weekly token capture: the kit and the published library match the committed
