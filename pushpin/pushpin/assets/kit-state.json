@@ -1,9 +1,9 @@
 {
   "$comment": "What the scheduled Figma check last found about the captures in this directory. Written by scripts/kit-state.mjs from a freshness --json report, read by scripts/freshness.mjs when no token is available. Not a capture: deliberately absent from manifest.json, because a verdict changing must not report every project as holding an older build.",
   "verdict": "moved",
-  "pluginVersion": "0.23.11",
+  "pluginVersion": "0.23.12",
   "against": {
-    "tokens": "2026-11-23",
+    "tokens": "2026-11-30",
     "components": "2026-11-18",
     "properties": null,
     "specs": "2026-11-18",
@@ -28,10 +28,10 @@
     }
   },
   "findings": [
-    "The content design rules have not been pulled in 69 days. Nothing is known to have changed — only that nobody has asked GitHub — so re-pull them before trusting a rule quoted out of them."
+    "The content design rules have not been pulled in 70 days. Nothing is known to have changed — only that nobody has asked GitHub — so re-pull them before trusting a rule quoted out of them."
   ],
   "brief": [
-    "Pushpin's copy of Thumbtack's content rules is 69 days old and may be behind; the next plugin update will carry a fresh one."
+    "Pushpin's copy of Thumbtack's content rules is 70 days old and may be behind; the next plugin update will carry a fresh one."
   ],
-  "observedAt": "2026-11-30"
+  "observedAt": "2026-12-01"
 }
