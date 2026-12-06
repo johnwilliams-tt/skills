@@ -28,10 +28,10 @@
     }
   },
   "findings": [
-    "The content design rules have not been pulled in 74 days. Nothing is known to have changed — only that nobody has asked GitHub — so re-pull them before trusting a rule quoted out of them."
+    "The content design rules have not been pulled in 75 days. Nothing is known to have changed — only that nobody has asked GitHub — so re-pull them before trusting a rule quoted out of them."
   ],
   "brief": [
-    "Pushpin's copy of Thumbtack's content rules is 74 days old and may be behind; the next plugin update will carry a fresh one."
+    "Pushpin's copy of Thumbtack's content rules is 75 days old and may be behind; the next plugin update will carry a fresh one."
   ],
-  "observedAt": "2026-12-05"
+  "observedAt": "2026-12-06"
 }
