@@ -4,13 +4,13 @@
     "fileKey": "VVRGrLgkPRU3vs765d5Q3r",
     "fileName": "Pushpin Thumbprint UI Kit",
     "libraryKey": "lk-003ce4846b4638268325b33ad167ece0cd390787a2782f1949cee2e38ca2e7719472f0968d45b4c2f0db9b35ec1820babadcf97a9f40fdd6cc84ba22f7b10a80",
-    "extractedAt": "2026-11-30",
-    "bindableCount": 131,
-    "hiddenCount": 169,
-    "verifiedAt": "2026-11-30",
+    "extractedAt": "2026-12-07",
+    "bindableCount": 132,
+    "hiddenCount": 168,
+    "verifiedAt": "2026-12-07",
     "verifiedIn": "rXFecV4AAtgjaES8935fbh",
-    "verifiedCount": 131,
-    "verifiedBy": "All 131 bindable keys imported successfully into file rXFecV4AAtgjaES8935fbh on 2026-11-30, and every published key matched the committed one in both directions. Written from verifiedAt, verifiedIn and verifiedCount; see scripts/check.md section 2 for the pass that sets them."
+    "verifiedCount": 132,
+    "verifiedBy": "All 132 bindable keys imported successfully into file rXFecV4AAtgjaES8935fbh on 2026-12-07, and every published key matched the committed one in both directions. Written from verifiedAt, verifiedIn and verifiedCount; see scripts/check.md section 2 for the pass that sets them."
   },
 
   "$howToUse": {
@@ -57,6 +57,7 @@
       "border/neutral/inverse": "e64b1e9b9221328be3b7dda6a632d32114d4762e",
       "border/disabled/default": "651e84eecb5f6b96832c78778fcbd6982059326c",
       "border/disabled/medium": "cf8427000088b7406b395b0cca2755830c5b572c",
+      "border/neutral/default/active": "09ee8b0fef162dd9debddbd398f16c9c62f0c108",
       "border/alert/default": "79cecb4b782f6ce2a9f0f22fbd9970e08616eea9",
       "border/alert/default/pressed": "b15f535d18044f932abd2701039b47b54875d6c4",
       "border/ratings/default": "72b2b62eaa62338ec70459978d0cc9ebeced9508",
@@ -207,7 +208,6 @@
       "background/neutral/default/active",
       "background/neutral/low/pressed",
       "background/neutral/inverse/hover",
-      "border/neutral/default/active",
       "border/neutral/low/active",
       "border/neutral/default/pressed",
       "border/neutral/strong/active",

@@ -17,6 +17,20 @@ Changes are grouped the way `diff.mjs` classifies them:
 An entry about the plugin rather than the capture adds **Fixed** for a bug in
 the toolchain, which `diff.mjs` has no category for.
 
+## 0.23.13 — 2026-12-07
+
+The weekly capture found Semantic Colors border/neutral/default/active newly
+published and bindable; its value is unchanged. All 132 bindable keys imported
+in the consuming file with no failures.
+
+Re-captured: `tokens.figma.json` (captured 2026-11-30 → 2026-12-07),
+`variable-keys.figma.json` (captured 2026-11-30 → 2026-12-07; verified
+2026-11-30 → 2026-12-07).
+
+**Added**
+
+- Semantic Colors/border/neutral/default/active: now published and bindable
+
 ## 0.23.12 — 2026-11-30
 
 Weekly token capture found no token changes: all 300 Tokens variables, 131
