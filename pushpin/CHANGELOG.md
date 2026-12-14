@@ -17,6 +17,22 @@ Changes are grouped the way `diff.mjs` classifies them:
 An entry about the plugin rather than the capture adds **Fixed** for a bug in
 the toolchain, which `diff.mjs` has no category for.
 
+## 0.23.14 — 2026-12-14
+
+The weekly capture found one new Semantic Colors token, text/brand/default
+(Light @blue/700, Dark @blue/400), published and bindable; nothing else moved.
+All 133 bindable keys imported in the consuming file with no failures.
+
+Re-captured: `tokens.figma.json` (captured 2026-12-07 → 2026-12-14),
+`variable-keys.figma.json` (captured 2026-12-07 → 2026-12-14; verified
+2026-12-07 → 2026-12-14).
+
+**Added**
+
+- semanticColors: new token "text/brand/default"
+- variable-keys.figma.json · bindable · Semantic Colors: "text/brand/default" is
+  new
+
 ## 0.23.13 — 2026-12-07
 
 The weekly capture found Semantic Colors border/neutral/default/active newly

@@ -4,13 +4,13 @@
     "fileKey": "VVRGrLgkPRU3vs765d5Q3r",
     "fileName": "Pushpin Thumbprint UI Kit",
     "libraryKey": "lk-003ce4846b4638268325b33ad167ece0cd390787a2782f1949cee2e38ca2e7719472f0968d45b4c2f0db9b35ec1820babadcf97a9f40fdd6cc84ba22f7b10a80",
-    "extractedAt": "2026-12-07",
-    "bindableCount": 132,
+    "extractedAt": "2026-12-14",
+    "bindableCount": 133,
     "hiddenCount": 168,
-    "verifiedAt": "2026-12-07",
+    "verifiedAt": "2026-12-14",
     "verifiedIn": "rXFecV4AAtgjaES8935fbh",
-    "verifiedCount": 132,
-    "verifiedBy": "All 132 bindable keys imported successfully into file rXFecV4AAtgjaES8935fbh on 2026-12-07, and every published key matched the committed one in both directions. Written from verifiedAt, verifiedIn and verifiedCount; see scripts/check.md section 2 for the pass that sets them."
+    "verifiedCount": 133,
+    "verifiedBy": "All 133 bindable keys imported successfully into file rXFecV4AAtgjaES8935fbh on 2026-12-14, and every published key matched the committed one in both directions. Written from verifiedAt, verifiedIn and verifiedCount; see scripts/check.md section 2 for the pass that sets them."
   },
 
   "$howToUse": {
@@ -79,6 +79,7 @@
       "text/alert/strong": "257b358073e2102f04274d1576ae1769f5677a03",
       "heading/neutral/default": "5998fc0d137a0bd74ea86e565db08fde0764267b",
       "heading/neutral/medium": "a1c371f93f9d74c16ae48679ac8d5a3e7dda3319",
+      "text/brand/default": "a1e530d36853aec94da6781ddb1a1c1045fdce4d",
       "heading/neutral/low": "26afd7bb25fc104b0451e71de15e820ad7628844",
       "heading/neutral/inverse": "834aacb748b9f249bd1a86d540a5e01e6fb05acb",
       "link/neutral/default": "62a2bd71b0fc3febcda672d2d7d99cde1000218a",

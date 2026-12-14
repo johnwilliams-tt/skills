@@ -190,6 +190,7 @@
   --pp-text-alert-strong: var(--pp-color-red-950);
   --pp-heading-neutral-default: var(--pp-color-gray-950);
   --pp-heading-neutral-medium: var(--pp-color-gray-600);
+  --pp-text-brand-default: var(--pp-color-blue-700);
   --pp-heading-neutral-low: var(--pp-color-gray-500);
   --pp-heading-neutral-inverse: var(--pp-color-system-white);
   --pp-link-neutral-default: var(--pp-text-neutral-default);
@@ -428,6 +429,7 @@
   --pp-text-alert-strong: var(--pp-color-red-100);
   --pp-heading-neutral-default: var(--pp-color-gray-50);
   --pp-heading-neutral-medium: var(--pp-color-gray-300);
+  --pp-text-brand-default: var(--pp-color-blue-400);
   --pp-heading-neutral-low: var(--pp-color-gray-300);
   --pp-heading-neutral-inverse: var(--pp-color-gray-950);
   --pp-link-neutral-default: var(--pp-text-neutral-default);
@@ -542,6 +544,7 @@
     --pp-text-alert-strong: var(--pp-color-red-100);
     --pp-heading-neutral-default: var(--pp-color-gray-50);
     --pp-heading-neutral-medium: var(--pp-color-gray-300);
+    --pp-text-brand-default: var(--pp-color-blue-400);
     --pp-heading-neutral-low: var(--pp-color-gray-300);
     --pp-heading-neutral-inverse: var(--pp-color-gray-950);
     --pp-link-neutral-default: var(--pp-text-neutral-default);

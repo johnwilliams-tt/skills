@@ -3,9 +3,9 @@
   "source": {
     "fileKey": "VVRGrLgkPRU3vs765d5Q3r",
     "fileName": "Pushpin Thumbprint UI Kit",
-    "extractedAt": "2026-11-18",
+    "extractedAt": "2026-12-14",
     "collections": 22,
-    "variables": 425
+    "variables": 426
   },
   "Tokens / Breakpoint": {
     "VariableID:9098:2130": "large",
@@ -281,6 +281,7 @@
     "VariableID:15233:6996": "text/neutral/medium",
     "VariableID:17863:221": "text/neutral/inverse",
     "VariableID:18021:104124": "heading/neutral/medium",
+    "VariableID:43655:1277": "text/brand/default",
     "VariableID:18288:40787": "heading/neutral/low",
     "VariableID:17863:200": "text/brand/medium",
     "VariableID:17515:13591": "heading/neutral/inverse",
