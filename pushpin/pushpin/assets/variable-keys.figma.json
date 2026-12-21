@@ -4,13 +4,13 @@
     "fileKey": "VVRGrLgkPRU3vs765d5Q3r",
     "fileName": "Pushpin Thumbprint UI Kit",
     "libraryKey": "lk-003ce4846b4638268325b33ad167ece0cd390787a2782f1949cee2e38ca2e7719472f0968d45b4c2f0db9b35ec1820babadcf97a9f40fdd6cc84ba22f7b10a80",
-    "extractedAt": "2026-12-14",
-    "bindableCount": 133,
-    "hiddenCount": 168,
-    "verifiedAt": "2026-12-14",
+    "extractedAt": "2026-12-21",
+    "bindableCount": 138,
+    "hiddenCount": 163,
+    "verifiedAt": "2026-12-21",
     "verifiedIn": "rXFecV4AAtgjaES8935fbh",
-    "verifiedCount": 133,
-    "verifiedBy": "All 133 bindable keys imported successfully into file rXFecV4AAtgjaES8935fbh on 2026-12-14, and every published key matched the committed one in both directions. Written from verifiedAt, verifiedIn and verifiedCount; see scripts/check.md section 2 for the pass that sets them."
+    "verifiedCount": 138,
+    "verifiedBy": "All 138 bindable keys imported successfully into file rXFecV4AAtgjaES8935fbh on 2026-12-21, and every published key matched the committed one in both directions. Written from verifiedAt, verifiedIn and verifiedCount; see scripts/check.md section 2 for the pass that sets them."
   },
 
   "$howToUse": {
@@ -28,6 +28,11 @@
       "background/neutral/strong": "87cba90cc273357fc6fe872a4ec0cc7b0c88d33c",
       "background/neutral/heavy": "a0cb63c74c6b4311b8031455760c111363fdfb27",
       "background/neutral/inverse": "619db540687b3e02c18c935dc181d5a947c8328b",
+      "background/neutral/low/hover": "dfaf165e69c7e16c53d37330889bb8f947c1eee9",
+      "background/neutral/default/hover": "c23cce81e3d0c0e801afb23398b04f0d2a05d84d",
+      "background/neutral/default/pressed": "23fbfc807a11f3dddd092d082a1eec41c705e900",
+      "background/neutral/default/active": "5fa998510a73025cbb929f08d3c89205082fe5db",
+      "background/neutral/low/pressed": "28e82a8bd4526d11330b89f16994f1ed245b4ef2",
       "background/neutral/strong/active": "069766d76b10429142aef1cee669f21440710e7d",
       "background/disabled/low": "e46e62aaac82601d4036462b721b442790791eb9",
       "background/disabled/medium": "325efb68524cf4eda80c101a1c00eb172c4790c4",
@@ -203,11 +208,6 @@
     ],
 
     "Semantic Colors": [
-      "background/neutral/low/hover",
-      "background/neutral/default/hover",
-      "background/neutral/default/pressed",
-      "background/neutral/default/active",
-      "background/neutral/low/pressed",
       "background/neutral/inverse/hover",
       "border/neutral/low/active",
       "border/neutral/default/pressed",

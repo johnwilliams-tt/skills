@@ -17,6 +17,26 @@ Changes are grouped the way `diff.mjs` classifies them:
 An entry about the plugin rather than the capture adds **Fixed** for a bug in
 the toolchain, which `diff.mjs` has no category for.
 
+## 0.23.15 — 2026-12-21
+
+Weekly capture: five Semantic Colors tokens (background/neutral/low/hover,
+background/neutral/low/pressed, background/neutral/default/hover,
+background/neutral/default/pressed, background/neutral/default/active) are now
+published and bindable, with their values unchanged. All 138 bindable keys
+imported in the consuming file.
+
+Re-captured: `tokens.figma.json` (captured 2026-12-14 → 2026-12-21),
+`variable-keys.figma.json` (captured 2026-12-14 → 2026-12-21; verified
+2026-12-14 → 2026-12-21).
+
+**Added**
+
+- Semantic Colors/background/neutral/low/hover: now published and bindable
+- Semantic Colors/background/neutral/default/hover: now published and bindable
+- Semantic Colors/background/neutral/default/pressed: now published and bindable
+- Semantic Colors/background/neutral/default/active: now published and bindable
+- Semantic Colors/background/neutral/low/pressed: now published and bindable
+
 ## 0.23.14 — 2026-12-14
 
 The weekly capture found one new Semantic Colors token, text/brand/default
