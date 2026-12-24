@@ -29,12 +29,12 @@
     }
   },
   "findings": [
-    "The Annotation Kit capture has not been taken in 35 days. Nothing is known to have changed — only that it has been long enough that nobody has checked, so re-capture it before trusting a value out of it.",
-    "The content design rules have not been pulled in 92 days. Nothing is known to have changed — only that nobody has asked GitHub — so re-pull them before trusting a rule quoted out of them."
+    "The Annotation Kit capture has not been taken in 36 days. Nothing is known to have changed — only that it has been long enough that nobody has checked, so re-capture it before trusting a value out of it.",
+    "The content design rules have not been pulled in 93 days. Nothing is known to have changed — only that nobody has asked GitHub — so re-pull them before trusting a rule quoted out of them."
   ],
   "brief": [
-    "Pushpin's copy of the Annotation Kit is 35 days old and may be behind; the next plugin update will carry a fresh one.",
-    "Pushpin's copy of Thumbtack's content rules is 92 days old and may be behind; the next plugin update will carry a fresh one."
+    "Pushpin's copy of the Annotation Kit is 36 days old and may be behind; the next plugin update will carry a fresh one.",
+    "Pushpin's copy of Thumbtack's content rules is 93 days old and may be behind; the next plugin update will carry a fresh one."
   ],
-  "observedAt": "2026-12-23"
+  "observedAt": "2026-12-24"
 }
